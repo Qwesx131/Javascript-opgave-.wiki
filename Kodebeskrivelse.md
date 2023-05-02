@@ -14,7 +14,7 @@
     hvis over grænseværdi farv border på dom elementet(tekstfelterne) grøn og sæt fName eller eName til true. 
     hvis ikke, så farv border rød og sæt fName eller eName til false.  
 
-### submit validation 
+### Submit validation 
 
         Kræver: 
         Fornavn – min. 2 karakterer

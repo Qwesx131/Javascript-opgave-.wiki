@@ -16,9 +16,8 @@
 
 ### submit validation 
 
-**kræver: **
-
-    	Fornavn – min. 2 karakterer
+        **KRAV: **
+        Fornavn – min. 2 karakterer
 	Efternavn – min. 2 karakterer 
         E-mail – Skal valideres som valid e-mail ”@”
 

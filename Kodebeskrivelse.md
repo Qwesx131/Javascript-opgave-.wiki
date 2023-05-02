@@ -21,4 +21,5 @@
 	Efternavn – min. 2 karakterer 
         E-mail – Skal valideres som valid e-mail ”@”
         formen forsvinder og en alert der meddeler gennemførelsen med teksten "Tak for dine oplysninger" 
+        
    

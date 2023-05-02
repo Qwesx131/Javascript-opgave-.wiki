@@ -1,5 +1,5 @@
 # Global variabler
-  fName: er formfeltet fornavn valideret 
+  fName: er formfeltet fornavn valideret <br>
   eName: er formfeltet efternavn valideret 
 
 ## Realtime validering

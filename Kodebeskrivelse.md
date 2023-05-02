@@ -16,10 +16,9 @@
 
 ### submit validation 
 
-        **KRAV: **
+        Kræver: 
         Fornavn – min. 2 karakterer
-	Efternavn – min. 2 karakterer 
-        E-mail – Skal valideres som valid e-mail ”@”
+	Efternavn – min. 2 karakterer
         formen forsvinder og en alert der meddeler gennemførelsen med teksten "Tak for dine oplysninger" 
         
    

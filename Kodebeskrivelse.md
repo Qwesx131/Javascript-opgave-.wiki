@@ -20,6 +20,6 @@
         Kræver: 
         Fornavn – min. 2 karakterer
 	Efternavn – min. 2 karakterer
-        formen forsvinder og en alert der meddeler gennemførelsen med teksten "Tak for dine oplysninger" 
+        formen forsvinder og en alert meddeler gennemførelsen med teksten "Tak for dine oplysninger" 
         
    

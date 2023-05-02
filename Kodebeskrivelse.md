@@ -9,7 +9,8 @@
     send event til realtimeValidator
 
 ### RealtimeValidator
-    kræver: grænseværdi, antal karakterer i dom element
+    kræver: 
+    grænseværdi, antal karakterer i dom element
     sammenlign grænseværdi med antal karakterer 
     hvis over grænseværdi farv border på dom elementet(tekstfelterne) grøn og sæt fName eller eName til true. 
     hvis ikke, så farv border rød og sæt fName eller eName til false.  
